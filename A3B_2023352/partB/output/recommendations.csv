@@ -1,0 +1,31 @@
+method,user_id,rank,movie_id,title,score
+A,2,1,50,Star Wars (1977),393
+A,2,2,181,Return of the Jedi (1983),294
+A,2,3,174,Raiders of the Lost Ark (1981),263
+A,2,4,98,"Silence of the Lambs, The (1991)",249
+A,2,5,172,"Empire Strikes Back, The (1980)",220
+A,50,1,50,Star Wars (1977),162
+A,50,2,258,Contact (1997),134
+A,50,3,181,Return of the Jedi (1983),129
+A,50,4,127,"Godfather, The (1972)",118
+A,50,5,98,"Silence of the Lambs, The (1991)",114
+A,100,1,50,Star Wars (1977),298
+A,100,2,181,Return of the Jedi (1983),224
+A,100,3,100,Fargo (1996),209
+A,100,4,313,Titanic (1997),202
+A,100,5,1,Toy Story (1995),192
+B,2,1,50,Star Wars (1977),2.3214422752845403
+B,2,2,124,Lone Star (1996),1.8561487198753222
+B,2,3,257,Men in Black (1997),1.8391996461763904
+B,2,4,181,Return of the Jedi (1983),1.8349362318017526
+B,2,5,690,Seven Years in Tibet (1997),1.6866533552580065
+B,50,1,313,Titanic (1997),1.1898466871292959
+B,50,2,302,L.A. Confidential (1997),1.0210532478274414
+B,50,3,272,Good Will Hunting (1997),0.8119413934981957
+B,50,4,270,Gattaca (1997),0.7909457209457209
+B,50,5,310,"Rainmaker, The (1997)",0.7493151308719331
+B,100,1,313,Titanic (1997),2.917604321617295
+B,100,2,302,L.A. Confidential (1997),2.410249353161757
+B,100,3,307,"Devil's Advocate, The (1997)",1.764244451200973
+B,100,4,304,Fly Away Home (1996),1.5568598426662943
+B,100,5,333,"Game, The (1997)",1.3471195829260345
