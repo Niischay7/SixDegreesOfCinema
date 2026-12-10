@@ -1,4 +1,6 @@
-# MovieLens Graph Analytics: PageRank, Pregel, PowerGraph & Neo4j Recommendations
+# Six Degrees of Cinema
+
+### MovieLens Graph Analytics: PageRank, Pregel, PowerGraph & Neo4j Recommendations
 
 This project uses the **MovieLens 100K** ratings as a user–movie graph (943 users, 1,682 movies, 100,000 ratings) and studies two styles of graph processing:
 
